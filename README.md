@@ -64,7 +64,7 @@ python manage.py migrate
 | `DJANGO_CSRF_TRUSTED_ORIGINS` | empty | e.g. `https://example.com` |
 | `DB_ENGINE` | `sqlite` | `mysql` to use MySQL/MariaDB |
 
-## URL map (old PHP → new Django)
+
 | Django |
 
 | /auth/login/ |
